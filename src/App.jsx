@@ -1,7 +1,12 @@
-import './App.css'
+import Layout from "./components/Layout/Layout";
+import Router from "./router/Router";
 
 function App() {
-  return <h1>Kasa</h1>;
+  return (
+    <Layout>
+      <Router />
+    </Layout>
+  );
 }
 
 export default App;

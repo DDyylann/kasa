@@ -1,0 +1,11 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.card {
+  background: linear-gradient(to bottom, $color-primary, darken($color-primary, 20%));
+  border-radius: $radius;
+
+  @include mobile {
+    height: 255px;
+  }
+}
