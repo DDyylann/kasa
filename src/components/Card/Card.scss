@@ -2,10 +2,41 @@
 @use "../../styles/mixins" as *;
 
 .card {
-  background: linear-gradient(to bottom, $color-primary, darken($color-primary, 20%));
-  border-radius: $radius;
+  position: relative;
+  display: block;
+  aspect-ratio: 1 / 1;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(0, 0, 0, 0.5));
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  &__title {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    z-index: 1; // au-dessus du dégradé
+    margin: 0;
+    color: $color-white;
+    font-size: 18px;
+    font-weight: 500;
+  }
 
   @include mobile {
+    aspect-ratio: auto;
     height: 255px;
   }
 }

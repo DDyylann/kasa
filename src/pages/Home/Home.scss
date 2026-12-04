@@ -1,0 +1,19 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.home__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  margin: 43px 0;
+  padding: 56px;
+  background: $color-background;
+  border-radius: 25px;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0;
+    background: none;
+  }
+}

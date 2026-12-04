@@ -1,0 +1,43 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 223px;
+    border-radius: 25px;
+    overflow: hidden;
+    background-color: cover;
+    background-position: center;
+
+    &--dark::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.3);
+    }
+
+    &__text {
+        position: relative;
+        margin: 0;
+        padding: 0 20px;
+        color: $color-white;
+        font-size: 48px;
+        font-weight: 500;
+        text-align: center;
+    }
+
+    @include mobile {
+    height: 111px;
+    border-radius: 10px;
+
+    &__text {
+      font-size: 24px;
+      text-align: left;
+      align-self: center;
+      margin-right: auto;
+    }
+  }
+}

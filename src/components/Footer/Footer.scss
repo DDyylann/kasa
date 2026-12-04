@@ -6,16 +6,15 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 30px;
+  gap: px;
   min-height: 209px;
   background: $color-text;
   color: $color-white;
 
   &__logo { height: 40px; }
-  &__text { margin: 0; font-size: 24px; text-align: center; }
+  &__text { margin: 0; font-size: 24px; text-align: center; font-weight: 500; }
 
   @include mobile {
-    min-height: 122px;
     gap: 12px;
     padding: 0 40px;
 
