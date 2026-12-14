@@ -1,0 +1,28 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as*;
+
+.host {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    &__name {
+        margin: 0;
+        max-width: 110px;
+        color: $color-primary;
+        font-size: 18px;
+        text-align: right;
+    }
+
+    &__picture {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    @include mobile {
+        &__name { font-size: 12px; }
+        &__picture { width: 32px; height: 32px;}
+    }
+}

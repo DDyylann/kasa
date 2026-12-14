@@ -1,0 +1,13 @@
+@use "../../styles/mixins" as *;
+
+.rating {
+    display: flex;
+    gap: 6px;
+
+    &__star { width: 36px; height: 36px; }
+
+    @include mobile {
+        gap: 2px;
+        &__star { width: 15px; height: 15px; }
+    }
+}

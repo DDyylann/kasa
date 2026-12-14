@@ -1,0 +1,16 @@
+@use "../../styles/variables" as *;
+@use "../../styles/mixins" as *;
+
+.tag {
+    padding: 3px 30px;
+    border-radius: 10px;
+    background: $color-primary;
+    color: $color-white;
+    font-size: 14px;
+    list-style: none;
+
+    @include mobile {
+        padding: 2px 20px;
+        font-size: 10px;
+    }
+}
